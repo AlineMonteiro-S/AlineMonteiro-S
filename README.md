@@ -4,5 +4,5 @@ Desenvolvedora SAP ABAP ✨
 
 - 💻 Trabalho com a linguagem ABAP, desenvolvida pela SAP
 - 🌱 Estudando ABAP para melhorar meus conhecimentos
-- 💁🏽‍♀️ Pronouns: Ela/Dela
+- 💁🏽‍♀️ Ela/Dela
 
